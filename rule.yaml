@@ -25,7 +25,6 @@ payload:
   - DOMAIN-SUFFIX,japanhub.net
   - DOMAIN-SUFFIX,thatav.net
   - DOMAIN-SUFFIX,cordcloud.org
-  - DOMAIN-SUFFIX,xfantasy.tv
   - DOMAIN-SUFFIX,k2s.cc
   - DOMAIN-SUFFIX,clips4sale.com
   - DOMAIN-SUFFIX,cordcloud.cc
@@ -34,7 +33,6 @@ payload:
   - DOMAIN-SUFFIX,telegram.org
   - DOMAIN-SUFFIX,zhs.ooo
   - DOMAIN-SUFFIX,cccat.io
-  - DOMAIN-SUFFIX,internal.example.com
   - DOMAIN-SUFFIX,example.com
   - DOMAIN-SUFFIX,vanwanet.com
   - DOMAIN-SUFFIX,lbry.com
@@ -85,20 +83,15 @@ payload:
   - DOMAIN-SUFFIX,candelatech.com
   - DOMAIN-SUFFIX,thekelleys.org.uk
   - DOMAIN-SUFFIX,busybox.net
-  - DOMAIN-SUFFIX,1.1.1.1
-  - IP-CIDR,1.1.1.1/32
+  - IP-CIDR,1.1.1.1/32,no-resolve
   - DOMAIN-SUFFIX,hotlink.cc
   - DOMAIN-SUFFIX,bondageobserver.com
   - DOMAIN-SUFFIX,k8s.gcr.io
   - DOMAIN-SUFFIX,poe.com
-  - DOMAIN-SUFFIX,ai.com
-  - DOMAIN-SUFFIX,openai.com
   - DOMAIN-SUFFIX,nat.dev
   - DOMAIN-SUFFIX,iole.tv
   - DOMAIN-SUFFIX,forefront.ai
-  - DOMAIN-SUFFIX,steamstatic.com
   - DOMAIN-SUFFIX,hsforms.com
-  - DOMAIN-SUFFIX,claude.ai
   - DOMAIN-SUFFIX,javdb.com
   - DOMAIN-SUFFIX,supjav.com
   - DOMAIN-SUFFIX,bingviz.com
@@ -111,10 +104,8 @@ payload:
   - DOMAIN-SUFFIX,mypikpak.com
   - DOMAIN-SUFFIX,laowang.vip
   - DOMAIN-SUFFIX,cnbdsm.com
-  - DOMAIN-SUFFIX,xifanacg.com
   - DOMAIN-SUFFIX,pornbb.org
   - DOMAIN-SUFFIX,vipergirls.to
-  - DOMAIN-SUFFIX,forumophilia.com
   - DOMAIN-SUFFIX,rust-lang.org
   - DOMAIN-SUFFIX,crates.io
   - DOMAIN-SUFFIX,mvk.com
